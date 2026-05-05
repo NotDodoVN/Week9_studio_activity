@@ -1,7 +1,7 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "data": {
-    "url": "seattle-weather.csv"
+    "url": "https://raw.githubusercontent.com/NotDodoVN/Week9_studio_activity/refs/heads/main/studio%20codes%20(week%209)/5_multiple_charts_html/seattle-weather.csv"
   },
   "width": "container",
   "transform": [
